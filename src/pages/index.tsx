@@ -5,10 +5,18 @@ import profileImage from "../images/profile_pic.jpg";
 const experience = [
   {
     company: "Capital One",
-    role: "Software Engineer",
-    period: "2020 — Present",
+    role: "Full Stack Software Engineer",
+    period: "2022 — Present",
     summary:
-      "Building and operating enterprise platform infrastructure with reliability, automation, and compliance at its core.",
+      "Design and build features for Capital One’s credit card customers, from user interfaces to the backend services that power them, with an emphasis on maintainability and scalability.",
+    tools: ["JavaScript", "Go", "Python", "AWS Lambda", "Java"],
+  },
+  {
+    company: "Capital One",
+    role: "Site Reliability Engineer",
+    period: "2020 — 2021",
+    summary:
+      "Maintaining and operating enterprise containerization platform with reliability, automation, and compliance at its core.",
     tools: ["Go", "Python", "Terraform", "Nomad", "Consul", "Vault"],
   },
   {
