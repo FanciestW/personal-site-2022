@@ -16,7 +16,7 @@ const experience = [
     role: "Site Reliability Engineer",
     period: "2020 — 2021",
     summary:
-      "Maintaining and operating enterprise containerization platform with reliability, automation, and compliance at its core.",
+      "Engineered and maintained an enterprise wide container hosting platform with reliability, automation, and compliance at its core.",
     tools: ["Go", "Python", "Terraform", "Nomad", "Consul", "Vault"],
   },
   {
