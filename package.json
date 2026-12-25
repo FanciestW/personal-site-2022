@@ -16,30 +16,24 @@
     "clean": "gatsby clean",
     "typecheck": "tsc --noEmit"
   },
+  "resolutions": {
+    "@babel/helper-create-class-features-plugin": "7.29.20",
+    "whatwg-url@npm:^5.0.0": "patch:whatwg-url@npm%3A5.0.0#~/.yarn/patches/whatwg-url-npm-5.0.0-374fb45e60.patch",
+    "tr46@npm:~0.0.3": "patch:tr46@npm%3A0.0.3#~/.yarn/patches/tr46-npm-0.0.3-de53018915.patch",
+    "@parcel/package-manager@npm:2.8.3": "patch:@parcel/package-manager@npm%3A2.8.3#~/.yarn/patches/@parcel-package-manager-npm-2.8.3-0dc329e43e.patch"
+  },
   "dependencies": {
-    "@emotion/react": "^11.9.3",
-    "@emotion/styled": "^11.9.3",
     "@fontsource/roboto": "^4.5.7",
-    "@fortawesome/fontawesome-svg-core": "^6.1.1",
-    "@fortawesome/free-brands-svg-icons": "^6.1.1",
-    "@fortawesome/free-solid-svg-icons": "^6.1.2",
-    "@fortawesome/react-fontawesome": "^0.2.0",
-    "@mui/material": "^5.8.6",
-    "gatsby": "^4.13.1",
-    "gatsby-source-filesystem": "^4.17.0",
-    "prop-types": "^15.8.1",
-    "react": "^17.0.1",
-    "react-dom": "^17.0.1",
-    "react-scroll": "^1.8.7"
+    "gatsby": "^5.16.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@types/node": "^18.0.0",
-    "@types/prop-types": "^15.7.5",
     "@types/react": "^18.0.14",
     "@types/react-dom": "^18.0.5",
-    "@types/react-scroll": "^1",
     "autoprefixer": "^10.4.7",
-    "gatsby-plugin-postcss": "^5.17.0",
+    "gatsby-plugin-postcss": "^6.16.1",
     "postcss": "^8.4.14",
     "tailwindcss": "^3.1.4",
     "typescript": "^4.6.4"

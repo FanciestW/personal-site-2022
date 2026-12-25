@@ -1,0 +1,12 @@
+diff --git a/lib/index.js b/lib/index.js
+index 876a6ebf65520fd672a7e2b3e47c09e523a76186..41051455caa5944c5f7543a20bec85feb952d7e9 100644
+--- a/lib/index.js
++++ b/lib/index.js
+@@ -3353,6 +3353,7 @@ class NodePackageManager {
+         return this.load(resolved, from);
+     }
+     load(filePath, from) {
++        if (filePath === "punycode" || filePath === "node:punycode") return require("punycode/");
+         if (!(0, ($parcel$interopDefault($1esxr$path))).isAbsolute(filePath)) // Node builtin module
+         // $FlowFixMe
+         return require(filePath);
